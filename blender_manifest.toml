@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "skinweld_lite"
+version = "0.4.0"
+name = "SkinWeld Lite"
+tagline = "Weld one part onto your character, clean and smooth"
+maintainer = "Rigsmith"
+type = "add-on"
+tags = ["Mesh", "Rigging", "Game Engine"]
+blender_version_min = "4.5.0"
+license = ["SPDX:GPL-3.0-or-later"]

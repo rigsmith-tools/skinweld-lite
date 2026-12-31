@@ -1,0 +1,5 @@
+SkinWeld Lite, by Rigsmith. License of the add-on: GPL-3.0-or-later (https://www.gnu.org/licenses/gpl-3.0.html)
+
+Sample file, sample/SkinWeld_Sample.blend:
+Head and eyes: Blender Studio, Human Base Meshes 1.4.1, CC0 (https://creativecommons.org/publicdomain/zero/1.0/). Face reshaped, rig and shape key added by Rigsmith.
+Horns: made by Rigsmith. The whole sample file is CC0.
